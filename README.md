@@ -1,19 +1,50 @@
-# Company Research Tool
-
 <div align="center">
 
-**Discover a company's public web footprint from a single search.**
+# 🔎 Company Research Tool
 
-[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Flask](https://img.shields.io/badge/Flask-3.x-000000?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
+### Turn a company name into a compact public web profile
 
-A lightweight Flask application that identifies a company website and summarizes
-public homepage information, visible career links, technology signals, server
-details, and domain registration data.
+[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
+[![Serper](https://img.shields.io/badge/Search-Serper-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://serper.dev/)
+[![BeautifulSoup](https://img.shields.io/badge/HTML-BeautifulSoup-43A047?style=for-the-badge)](https://www.crummy.com/software/BeautifulSoup/)
+
+<img src="https://placehold.co/1100x360/17243b/ffffff/png?text=Company+Research+Tool&font=montserrat" alt="Company Research Tool banner" width="100%">
+
+<br>
+
+**A lightweight Flask app for responsible company website research**
 
 </div>
 
-## Features
+---
+
+## ✨ What You Can Discover
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      🔍<br><strong>Website Search</strong><br>
+      <sub>Find an official company domain</sub>
+    </td>
+    <td align="center" width="25%">
+      🧩<br><strong>Technology Signals</strong><br>
+      <sub>Spot common frameworks and tools</sub>
+    </td>
+    <td align="center" width="25%">
+      💼<br><strong>Career Links</strong><br>
+      <sub>Locate visible jobs and LinkedIn pages</sub>
+    </td>
+    <td align="center" width="25%">
+      🌐<br><strong>Domain Insights</strong><br>
+      <sub>Check server and registration details</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🚀 Key Features
 
 - Search for an official company website with Serper
 - Extract the page title and meta description
@@ -24,7 +55,9 @@ details, and domain registration data.
 - Block private, loopback, and otherwise non-public hosts
 - Respect `robots.txt` before reading a homepage
 
-## Tech Stack
+---
+
+## 🛠️ Tech Stack
 
 | Layer | Technology |
 | --- | --- |
@@ -35,7 +68,9 @@ details, and domain registration data.
 | Search | Serper API |
 | Domain data | Public RDAP |
 
-## Getting Started
+---
+
+## ⚡ Getting Started
 
 ### Prerequisites
 
@@ -70,13 +105,31 @@ Visit [http://127.0.0.1:5000](http://127.0.0.1:5000).
 Enter a company name such as `Infosys` and leave the website field empty to use
 Serper, or enter a website directly to skip company-name search.
 
-## Run Tests
+---
+
+## 🧪 Run Tests
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest
 ```
 
-## How It Works
+---
+
+## 🔄 How It Works
+
+```text
+Company Name  ──▶  Serper Search  ──▶  Public Host Check
+                                                  │
+                                                  ▼
+                RDAP Registration  ◀──  Homepage Analysis
+                                                  │
+                                                  ▼
+                              Title • Description • Links • Stack
+```
+
+---
+
+## 🧭 Research Process
 
 1. Finds a likely official website from public search results.
 2. Checks that the host is publicly reachable.
@@ -85,7 +138,9 @@ Serper, or enter a website directly to skip company-name search.
 5. Matches known technology signatures.
 6. Queries RDAP for the domain registration year.
 
-## Known Limitations
+---
+
+## ⚠️ Known Limitations
 
 - Company-name search is heuristic; verify websites with similar names.
 - The tool reads only the homepage and does not crawl LinkedIn or careers pages.
@@ -93,7 +148,9 @@ Serper, or enter a website directly to skip company-name search.
 - Some websites hide server headers or registration data.
 - A domain registration year is not necessarily the company's founding year.
 
-## Responsible Use
+---
+
+## 🛡️ Responsible Use
 
 Use public pages responsibly, review each website's terms and `robots.txt`, and
 avoid collecting personal or login-protected data.
