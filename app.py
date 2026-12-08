@@ -283,8 +283,7 @@ def index():
         except (ValueError, requests.RequestException) as exception:
             error = str(exception) or "The website could not be researched."
 
-    return render_template("index.jinja2", report=report, error=error)
-
+    return render_template("index.txt", report=report, error=error)
 
 if __name__ == "__main__":
     app.run()
