@@ -1,1 +1,3 @@
-templates/*.html linguist-detectable=false
+templates/** linguist-generated=true
+templates/** linguist-vendored=true
+templates/** linguist-detectable=false
